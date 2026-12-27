@@ -1,0 +1,487 @@
+{
+ "folk": [
+  {
+   "id": "sanna",
+   "namn": "Sanna",
+   "alder": 29,
+   "yrke": "bagare",
+   "kvinna": 1,
+   "tröja": "#c8577a",
+   "byxor": "#2b2f3a",
+   "hem": [
+    -190,
+    -190
+   ],
+   "jobb": [
+    -150,
+    -140
+   ],
+   "fritid": [
+    -115,
+    -235
+   ],
+   "romans": true,
+   "gillar": "fika",
+   "rader": {
+    "ny": [
+     "Hej. Har vi setts förut?",
+     "Jag bakar. Fråga mig inte om klockan halv fem på morgonen."
+    ],
+    "bekant": [
+     "Du igen! Kanelbullarna tar slut före tio.",
+     "Jag såg dig springa förbi i går. Bråttom?"
+    ],
+    "vän": [
+     "Jag sparade en bulle åt dig. Nästan hela.",
+     "Det är skönt att prata med någon som inte vill ha rabatt."
+    ],
+    "nära": [
+     "Om det händer något ringer jag dig först. Vet du det?",
+     "Kom förbi efter stängning så ska du få smaka något nytt."
+    ],
+    "partner": [
+     "Där är du. Jag har tänkt på dig hela passet.",
+     "Stanna en stund. Ingen har bråttom i dag."
+    ],
+    "ja": [
+     "Ja, gärna! Jag tar av förklädet.",
+     "Äntligen. Jag trodde aldrig du skulle fråga."
+    ],
+    "nej": [
+     "Inte än. Vi känner knappt varandra.",
+     "Fråga mig en annan dag."
+    ],
+    "skadad": [
+     "Vad håller du på med?! Gå härifrån."
+    ],
+    "dejt": [
+     "Det här var precis vad jag behövde.",
+     "Du är bra mycket roligare än degen."
+    ],
+    "tips": [
+     "Lelle på bilfirman betalar kontant för det mesta. Här, din del."
+    ]
+   }
+  },
+  {
+   "id": "omar",
+   "namn": "Omar",
+   "alder": 41,
+   "yrke": "busschaufför",
+   "kvinna": 0,
+   "tröja": "#2f5d9a",
+   "byxor": "#20232b",
+   "hem": [
+    -210,
+    -60
+   ],
+   "jobb": [
+    -60,
+    -110
+   ],
+   "fritid": [
+    -150,
+    -140
+   ],
+   "romans": false,
+   "gillar": "kaffe",
+   "rader": {
+    "ny": [
+     "Bussen går var tionde minut. Nästan.",
+     "Tja. Behöver du veta vägen?"
+    ],
+    "bekant": [
+     "Grannen! Kör du själv numera?",
+     "Jag såg en bil upp och ner på allén. Var det du?"
+    ],
+    "vän": [
+     "Sitt ner. Jag har sjutton minuter rast.",
+     "Du vet att jag inte frågar vad du håller på med."
+    ],
+    "nära": [
+     "Blir det bråk så står jag bakom dig. Bokstavligen.",
+     "Min bror säger att du är en bra människa. Jag sa att jag inte vet, men jag hoppas."
+    ],
+    "partner": [
+     "..."
+    ],
+    "ja": [
+     "Visst, jag följer med."
+    ],
+    "nej": [
+     "Inte i dag, jag börjar snart."
+    ],
+    "skadad": [
+     "Ta det lugnt! Jag har inte gjort dig något."
+    ],
+    "dejt": [
+     "Gott. Nästa gång bjuder jag."
+    ],
+    "tips": [
+     "En passagerare glömde ett kuvert. Ägaren hittas aldrig. Vi delar."
+    ]
+   }
+  },
+  {
+   "id": "linnea",
+   "namn": "Linnéa",
+   "alder": 34,
+   "yrke": "mekaniker",
+   "kvinna": 1,
+   "tröja": "#4a4f55",
+   "byxor": "#34495e",
+   "hem": [
+    -240,
+    60
+   ],
+   "jobb": [
+    -190,
+    100
+   ],
+   "fritid": [
+    -188,
+    108
+   ],
+   "romans": true,
+   "gillar": "blommor",
+   "rader": {
+    "ny": [
+     "Är det din bil som låter så där?",
+     "Verkstan stänger sex. Säger skylten."
+    ],
+    "bekant": [
+     "Du kör som en galning. Det är bra för affärerna.",
+     "Tre bucklor sedan sist. Imponerande."
+    ],
+    "vän": [
+     "Jag kan titta på bilen gratis. En gång.",
+     "Du är en av få som inte förklarar för mig hur en motor fungerar."
+    ],
+    "nära": [
+     "Jag litar på dig. Säg inte att jag sa det.",
+     "Ska vi köra en sväng? Du håller i dig."
+    ],
+    "partner": [
+     "Hej du. Händerna är oljiga, så du får stå ut.",
+     "Jag har byggt klart den. Vill du höra den?"
+    ],
+    "ja": [
+     "Ge mig fem minuter att tvätta händerna.",
+     "Okej. Men jag väljer musiken."
+    ],
+    "nej": [
+     "Lägg av. Vi är inte där."
+    ],
+    "skadad": [
+     "Rör mig inte!"
+    ],
+    "dejt": [
+     "Inte illa alls. Vi gör om det.",
+     "Jag skrattade. Det händer inte varje dag."
+    ],
+    "tips": [
+     "Jag sålde en motor som stod och skräpade. Halva är din."
+    ]
+   }
+  },
+  {
+   "id": "david",
+   "namn": "David",
+   "alder": 38,
+   "yrke": "bartender",
+   "kvinna": 0,
+   "tröja": "#1c1f24",
+   "byxor": "#2a2a2e",
+   "hem": [
+    -90,
+    40
+   ],
+   "jobb": [
+    -112,
+    150
+   ],
+   "fritid": [
+    -150,
+    -140
+   ],
+   "romans": true,
+   "gillar": "kaffe",
+   "rader": {
+    "ny": [
+     "Vi öppnar senare. Men hej.",
+     "Ny i kvarteret, eller bara ny för mig?"
+    ],
+    "bekant": [
+     "Det vanliga? Du har inget vanligt än. Vi jobbar på det.",
+     "Folk berättar allt för mig. Du berättar ingenting."
+    ],
+    "vän": [
+     "Du ser trött ut. Sitt.",
+     "Jag har hört ditt namn i fel sammanhang. Var försiktig."
+    ],
+    "nära": [
+     "Jag vet vilka som letar efter dig. Jag säger att jag inte vet något.",
+     "Det är lugnare när du är här."
+    ],
+    "partner": [
+     "Jag stänger tidigt i kväll. Gissa varför.",
+     "Kom hit, du."
+    ],
+    "ja": [
+     "Trodde aldrig du skulle fråga. Absolut."
+    ],
+    "nej": [
+     "Smickrande. Men nej, inte ännu."
+    ],
+    "skadad": [
+     "Ut. Nu."
+    ],
+    "dejt": [
+     "Det här var bättre än att torka glas."
+    ],
+    "tips": [
+     "Dricksburken. Säg inget till chefen, det är jag."
+    ]
+   }
+  },
+  {
+   "id": "birgitta",
+   "namn": "Birgitta",
+   "alder": 67,
+   "yrke": "pensionär",
+   "kvinna": 1,
+   "tröja": "#8a6fa8",
+   "byxor": "#4a4a52",
+   "hem": [
+    -60,
+    -200
+   ],
+   "jobb": [
+    -118,
+    -239
+   ],
+   "fritid": [
+    -150,
+    -150
+   ],
+   "romans": false,
+   "gillar": "blommor",
+   "rader": {
+    "ny": [
+     "Jaha, och vem är du då?",
+     "Förr var det lugnt här. Ganska."
+    ],
+    "bekant": [
+     "Du ser ut att behöva äta något.",
+     "Jag ser allt från mitt fönster. Allt."
+    ],
+    "vän": [
+     "Jag har bakat för mycket. Ta.",
+     "Jag säger till polisen att du var hos mig. Om de frågar."
+    ],
+    "nära": [
+     "Du är som familj nu. Jobbig familj.",
+     "Akta dig för de där vid tunnelbanan."
+    ],
+    "partner": [
+     "..."
+    ],
+    "ja": [
+     "Följa med dig? Varför inte, serien är slut."
+    ],
+    "nej": [
+     "Nej du, mina knän säger nej."
+    ],
+    "skadad": [
+     "Skäms du inte?!"
+    ],
+    "dejt": [
+     "Vad trevligt. Ingen bjuder en längre."
+    ],
+    "tips": [
+     "Här har du en slant. Säg inte emot."
+    ]
+   }
+  },
+  {
+   "id": "nils",
+   "namn": "Nils",
+   "alder": 52,
+   "yrke": "lärare på komvux",
+   "kvinna": 0,
+   "tröja": "#6b5a3e",
+   "byxor": "#3a3c42",
+   "hem": [
+    -20,
+    -90
+   ],
+   "jobb": [
+    -60,
+    -60
+   ],
+   "fritid": [
+    -115,
+    -235
+   ],
+   "romans": false,
+   "gillar": "fika",
+   "rader": {
+    "ny": [
+     "Ursäkta, jag letar efter mina glasögon.",
+     "Trevligt. Tror jag."
+    ],
+    "bekant": [
+     "Har du tänkt på att söka in? Det är aldrig för sent.",
+     "Vi ses ofta. Statistiskt märkligt."
+    ],
+    "vän": [
+     "Jag har skrivit om dig. Anonymt.",
+     "Du lyssnar faktiskt. Ovanligt."
+    ],
+    "nära": [
+     "Vad du än gör: ha en plan för att sluta.",
+     "Jag ställer upp. Jag har inte slagits sedan 1994."
+    ],
+    "partner": [
+     "..."
+    ],
+    "ja": [
+     "En promenad skulle göra gott."
+    ],
+    "nej": [
+     "Tyvärr, jag har uppsatser att rätta."
+    ],
+    "skadad": [
+     "Våld är ett misslyckande! Sluta!"
+    ],
+    "dejt": [
+     "Utmärkt kaffe. Utmärkt sällskap."
+    ],
+    "tips": [
+     "Jag vann på tipset. Du får en del, för logiken."
+    ]
+   }
+  },
+  {
+   "id": "jasmine",
+   "namn": "Jasmine",
+   "alder": 26,
+   "yrke": "frisör",
+   "kvinna": 1,
+   "tröja": "#d8a02c",
+   "byxor": "#1d1d22",
+   "hem": [
+    30,
+    -220
+   ],
+   "jobb": [
+    -45,
+    -120
+   ],
+   "fritid": [
+    -112,
+    150
+   ],
+   "romans": true,
+   "gillar": "blommor",
+   "rader": {
+    "ny": [
+     "Den frisyren. Vi borde prata.",
+     "Hej! Drop-in på torsdagar."
+    ],
+    "bekant": [
+     "Det blev lite bättre. Lite.",
+     "Alla pratar om dig i stolen. Bara så du vet."
+    ],
+    "vän": [
+     "Jag klipper dig gratis om du berättar vad som hände med pizzerian.",
+     "Du är kul. Konstig, men kul."
+    ],
+    "nära": [
+     "Jag har en extranyckel till salongen. Om du behöver gömma dig.",
+     "Jag blir orolig när du inte hör av dig."
+    ],
+    "partner": [
+     "Hej snygging. Ja, jag klippte dig själv.",
+     "Sitt still, du har ett löv i håret."
+    ],
+    "ja": [
+     "Ja! Vänta, jag byter skor.",
+     "Du hade tur, jag var ledig."
+    ],
+    "nej": [
+     "Haha, nej. Inte i de där kläderna."
+    ],
+    "skadad": [
+     "Är du sjuk i huvudet?!"
+    ],
+    "dejt": [
+     "Bästa kvällen på länge. Säg inte att jag sa det."
+    ],
+    "tips": [
+     "En kund gav fyrahundra i dricks för att jag skvallrade om dig. Halva var."
+    ]
+   }
+  },
+  {
+   "id": "tobias",
+   "namn": "Tobias",
+   "alder": 31,
+   "yrke": "väktare",
+   "kvinna": 0,
+   "tröja": "#30343c",
+   "byxor": "#16181c",
+   "hem": [
+    90,
+    -130
+   ],
+   "jobb": [
+    -150,
+    -145
+   ],
+   "fritid": [
+    -60,
+    -110
+   ],
+   "romans": true,
+   "gillar": "kaffe",
+   "rader": {
+    "ny": [
+     "Legitimation? Skämtar bara.",
+     "Jag jobbar. Ser det ut så?"
+    ],
+    "bekant": [
+     "Lugnt pass i dag. Säg inte att jag sa det.",
+     "Jag känner igen dig från en kamera."
+    ],
+    "vän": [
+     "Jag tittade åt andra hållet. Den här gången.",
+     "Träna med mig någon gång."
+    ],
+    "nära": [
+     "Jag tar smällen om det behövs. Det är ändå mitt jobb.",
+     "Bältet är av. Vad behöver du?"
+    ],
+    "partner": [
+     "Jag byter pass så vi ses.",
+     "Du får mig att glömma att jag är trött."
+    ],
+    "ja": [
+     "Gärna. Jag slutar nu."
+    ],
+    "nej": [
+     "Jag får inte, inte än."
+    ],
+    "skadad": [
+     "Lägg ner! Jag larmar!"
+    ],
+    "dejt": [
+     "Det var länge sedan jag bara satt."
+    ],
+    "tips": [
+     "Hittegods som ingen hämtat på ett år. Vårt nu."
+    ]
+   }
+  }
+ ]
+}

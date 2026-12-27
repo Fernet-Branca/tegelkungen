@@ -1,0 +1,14 @@
+{
+  "name": "tegelkungen",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Gå runt och utforska Skarpnäck i 3D, byggt på verkliga kartdata",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "main": "app/main.js",
+  "productName": "Tegelkungen"
+}

@@ -1,0 +1,9 @@
+pyarrow
+shapely
+numpy
+pillow
+rasterio
+opencv-python-headless
+etcpak
+scipy
+fast-simplification

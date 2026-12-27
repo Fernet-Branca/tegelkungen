@@ -1,0 +1,1646 @@
+{
+  "rop": [
+    "Hjälp!",
+    "Spring!",
+    "Han är inte klok!",
+    "Vad gör du?!",
+    "Ring polisen!",
+    "Undan!"
+  ],
+  "rånad": [
+    "Min bil! Stopp!",
+    "Är du galen?!",
+    "Ta den, gör mig inget!"
+  ],
+  "krock": [
+    "Ser du dig aldrig för?!",
+    "Min nya bil...",
+    "Det där får du betala!",
+    "Vilken idiot!"
+  ],
+  "larm": [
+    "Hallå, polisen? Skynda er!",
+    "Jag ringer polisen!",
+    "Jag såg vad du gjorde!",
+    "112? Det gäller Skarpnäck."
+  ],
+  "polis": [
+    "Polis! Stanna!",
+    "Ner på marken!",
+    "Släpp det du har i händerna!",
+    "Du kommer inte undan!"
+  ],
+  "gripen": [
+    "Det var allt. Händerna på ryggen.",
+    "Lugnt nu, så går det bra.",
+    "Du får åka med oss."
+  ],
+  "radio": {
+    "start": [
+      "Alla enheter, pågående brott vid {gata}.",
+      "Vi har ett larm från {gata}. Skicka en bil."
+    ],
+    "mer": [
+      "Den misstänkta är farlig. Fler enheter till {gata}.",
+      "Förstärkning till {gata}, omedelbart."
+    ],
+    "tappat": [
+      "Vi har tappat kontakten. Sök i området kring {gata}.",
+      "Ingen sikt. Spridning från {gata}."
+    ],
+    "slut": [
+      "Vi avbryter sökandet. Alla enheter tillbaka.",
+      "Ingen träff. Vi släpper det för i dag."
+    ]
+  },
+  "kassa": [
+    "Vingarna sitter vid hörnbordet varje kväll. Säg inte att jag sagt det.",
+    "Det pratas om en lastbil som bara kör på natten.",
+    "Polisbilarna är långsamma ute vid Flaten.",
+    "Förr var hela stadsdelen ett flygfält. Därför heter gatorna som de gör."
+  ],
+  "gäng": [
+    "Fel gata, kompis.",
+    "Vad glor du på?",
+    "Det här är vårt hörn.",
+    "Gå vidare medan du kan."
+  ],
+  "nej": [
+    "Nej tack. Inte i kväll.",
+    "Jag säger nej. Så är det här.",
+    "Du har druckit för mycket. Sov hemma."
+  ],
+  "personal": {
+    "bra": [
+      "Det är tryggt här. Det märks på stämningen.",
+      "Bra kväll. Gästerna sköter sig."
+    ],
+    "okej": [
+      "Det går. Men vi behöver fler vakter.",
+      "Kan vi prata om procenten någon gång?"
+    ],
+    "dåligt": [
+      "Jag har fått ett annat erbjudande.",
+      "Du bryr dig bara om kassan."
+    ]
+  },
+  "people": {
+    "viggo": [
+      "Viggo",
+      "Barndomsvän och biltjuv som aldrig hinner färdigt med en mening"
+    ],
+    "babs": [
+      "Babs",
+      "Driver halva stadsdelen från en kolonilott"
+    ],
+    "samira": [
+      "Samira",
+      "Klubbchef som sett allt och aldrig höjer rösten"
+    ],
+    "falk": [
+      "Falk",
+      "Kommissarie med dyr klocka"
+    ],
+    "mira": [
+      "Mira",
+      "Jobbar på Propellern och bestämmer själv"
+    ],
+    "cornelia": [
+      "Cornelia",
+      "Skuggrådets ledare, alltid i handskar"
+    ]
+  },
+  "missions": {
+    "forsta": {
+      "title": "Första jobbet",
+      "giver": "viggo",
+      "at": [
+        -120,
+        -170
+      ],
+      "reward": 800,
+      "intro": [
+        [
+          "Viggo",
+          "Kim! Du är tillbaka! Jag visste att du skulle, alltså, jag hoppades."
+        ],
+        [
+          "Kim",
+          "Bussen hit går fortfarande. Du sa att du hade ett jobb."
+        ],
+        [
+          "Viggo",
+          "En sportbil vid Pilotgatan. Ägaren är bortrest. Verkstan betalar bra, om den är hel."
+        ],
+        [
+          "Kim",
+          "Stjäla en bil första dagen. Som förr."
+        ],
+        {
+          "who": "Viggo",
+          "text": "Är du med?",
+          "val": [
+            [
+              "Jag är med.",
+              "ja"
+            ],
+            [
+              "Hur bra betalar de?",
+              "mer"
+            ]
+          ]
+        }
+      ],
+      "mid": {
+        "mer": [
+          [
+            "Viggo",
+            "Åttahundra. Okej, nio, men då får jag inte lunch."
+          ]
+        ],
+        "bil": [
+          [
+            "Viggo",
+            "Där är den! Inte en repa nu. Kör som din mormor."
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Viggo",
+          "Hel! Nästan. Här är dina pengar."
+        ],
+        [
+          "Kim",
+          "Vem är det vi jobbar åt, Viggo?"
+        ],
+        [
+          "Viggo",
+          "Babs. Hon vill träffa dig. Säg inget om lunchen."
+        ]
+      ],
+      "goals": [
+        "Ta sportbilen vid Pilotgatan",
+        "Kör bilen till Verkstan Svarta skruven"
+      ]
+    },
+    "skulden": {
+      "title": "Skulden",
+      "giver": "babs",
+      "at": [
+        -900,
+        -300
+      ],
+      "reward": 1200,
+      "intro": [
+        [
+          "Babs",
+          "Så det här är Kim. Du har din mammas ögon och hennes skulder."
+        ],
+        [
+          "Kim",
+          "Hur mycket?"
+        ],
+        [
+          "Babs",
+          "Tjugotusen. Men jag är rättvis. Ronny är skyldig mig pengar. Hämta dem, så drar vi av."
+        ],
+        [
+          "Kim",
+          "Och om han inte vill betala?"
+        ],
+        [
+          "Babs",
+          "Då förklarar du en gång till. Tydligare."
+        ]
+      ],
+      "mid": {
+        "ronny": [
+          [
+            "Ronny",
+            "Babs skickar en ny? Jag har inget! Lägg av!"
+          ]
+        ],
+        "ger": [
+          [
+            "Ronny",
+            "Sluta! Okej! Pengarna skulle till dotterns tandställning."
+          ],
+          {
+            "who": "Ronny",
+            "text": "Snälla. Ge mig en månad.",
+            "val": [
+              [
+                "Ta alla pengarna",
+                "ta"
+              ],
+              [
+                "Ge honom en månad",
+                "vänta"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [
+        [
+          "Babs",
+          "Klart redan?"
+        ]
+      ],
+      "endta": [
+        [
+          "Babs",
+          "Hela summan. Du är inte lika mjuk som du ser ut."
+        ]
+      ],
+      "endvänta": [
+        [
+          "Babs",
+          "En månad. Hm. Du lägger ut för honom, då. Men jag minns folk som håller ord."
+        ]
+      ],
+      "goals": [
+        "Åk till Ronny i Bagarmossen",
+        "Få stopp på Ronny"
+      ]
+    },
+    "provleveransen": {
+      "title": "Provleveransen",
+      "giver": "babs",
+      "at": [
+        -900,
+        -300
+      ],
+      "reward": 1500,
+      "intro": [
+        [
+          "Babs",
+          "Tre paket Norrsken. Tre kunder. Fyra minuter."
+        ],
+        [
+          "Kim",
+          "Jag trodde du odlade tomater."
+        ],
+        [
+          "Babs",
+          "Det gör jag också. Undvik poliserna, och räkna inte paketen högt."
+        ]
+      ],
+      "mid": {
+        "extra": [
+          [
+            "Kund",
+            "Bara ett? Jag betalar dubbelt om du råkar tappa ett till."
+          ],
+          {
+            "who": "Kund",
+            "text": "Vad säger du?",
+            "val": [
+              [
+                "Sälj ett extra paket",
+                "sälj"
+              ],
+              [
+                "Nej, bara det som är beställt",
+                "nej"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [
+        [
+          "Babs",
+          "I tid. Folk är sällan i tid."
+        ]
+      ],
+      "endsälj": [
+        [
+          "Babs",
+          "Det saknas ett paket. Jag drar det från din lön, och så pratar vi inte mer om det. Den här gången."
+        ]
+      ],
+      "endnej": [
+        [
+          "Babs",
+          "Och allt stämmer. Från och med nu säljer langarna till dig också."
+        ]
+      ],
+      "goals": [
+        "Lämna paketen, {n} kvar"
+      ]
+    },
+    "gathorn": {
+      "title": "Fel gathörn",
+      "giver": "viggo",
+      "at": [
+        -120,
+        -170
+      ],
+      "reward": 2000,
+      "intro": [
+        [
+          "Viggo",
+          "Vingarna står i vårt hörn vid allén! De skrattade åt min jacka!"
+        ],
+        [
+          "Kim",
+          "Den är ganska rolig."
+        ],
+        [
+          "Viggo",
+          "Babs säger att hörnet ska vara vårt i kväll. Du får låna en pistol. Jag håller, eh, utkik."
+        ]
+      ],
+      "mid": {
+        "fram": [
+          [
+            "Vingarna",
+            "Titta, Babs skickade barnvakten."
+          ]
+        ],
+        "mer": [
+          [
+            "Viggo",
+            "Det kommer fler! Från andra hållet! Eller samma!"
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Viggo",
+          "Du gjorde det! Vi gjorde det. Jag tutade i alla fall."
+        ],
+        [
+          "Kim",
+          "Du har ingen bil."
+        ],
+        [
+          "Viggo",
+          "Med munnen."
+        ]
+      ],
+      "goals": [
+        "Åk till hörnet vid Skarpnäcks allé",
+        "Ta hörnet, {n} kvar",
+        "Fler på väg: håll hörnet, {n} kvar"
+      ]
+    },
+    "nattklubben": {
+      "title": "Nattklubben",
+      "giver": "samira",
+      "at": [
+        128,
+        30
+      ],
+      "reward": 2500,
+      "intro": [
+        [
+          "Samira",
+          "Du är Babs nya. Jag heter Samira och det här är Propellern. Här är alla välkomna, utom de som är på väg."
+        ],
+        [
+          "Kim",
+          "Vilka är på väg?"
+        ],
+        [
+          "Samira",
+          "Tre män som vill ha beskyddarpengar. Mina anställda ska inte behöva se dem."
+        ]
+      ],
+      "mid": {
+        "män": [
+          [
+            "Utpressaren",
+            "Veckan är slut, Samira. Vem är du?"
+          ],
+          {
+            "who": "Utpressaren",
+            "text": "Flytta dig.",
+            "val": [
+              [
+                "Klubben är inte till salu.",
+                "slåss"
+              ],
+              [
+                "Här är tusen. Försvinn för i kväll.",
+                "betala"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [
+        [
+          "Samira",
+          "Tack. Du får köpa in dig i klubben om du vill. På ett villkor: personalen bestämmer över sig själva."
+        ],
+        [
+          "Kim",
+          "Det låter självklart."
+        ],
+        [
+          "Samira",
+          "Det är det inte på andra ställen."
+        ]
+      ],
+      "goals": [
+        "Möt utpressarna vid entrén",
+        "Stoppa utpressarna, {n} kvar"
+      ]
+    },
+    "kunden": {
+      "title": "Kunden",
+      "giver": "samira",
+      "at": [
+        128,
+        30
+      ],
+      "reward": 2200,
+      "intro": [
+        [
+          "Samira",
+          "En kund slog efter Mira när hon sa nej. Hon är okej, men han tog hennes telefon och stack."
+        ],
+        [
+          "Mira",
+          "Jag vill ha telefonen. Och jag vill att han aldrig kommer in igen."
+        ],
+        [
+          "Kim",
+          "Hur ser han ut?"
+        ],
+        [
+          "Mira",
+          "Röd jacka. Skräckslagen, om du skyndar dig."
+        ]
+      ],
+      "mid": {
+        "fast": [
+          [
+            "Kunden",
+            "Jag visste inte att hon menade nej! Ta telefonen!"
+          ],
+          {
+            "who": "Kim",
+            "text": "Vad händer med honom?",
+            "val": [
+              [
+                "Ring polisen. Mira får vittna om hon vill.",
+                "polis"
+              ],
+              [
+                "Försvinn från Skarpnäck. För alltid.",
+                "bort"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [
+        [
+          "Mira",
+          "Min telefon. Tack."
+        ]
+      ],
+      "endpolis": [
+        [
+          "Mira",
+          "Jag tänker vittna. Han ska inte göra så mot någon annan."
+        ],
+        [
+          "Samira",
+          "Du lät henne välja. Det pratas det om."
+        ]
+      ],
+      "endbort": [
+        [
+          "Mira",
+          "Bra. Jag hoppas att han håller sig borta."
+        ],
+        [
+          "Samira",
+          "Det gör han, efter det där."
+        ]
+      ],
+      "goals": [
+        "Stoppa mannen i röd jacka"
+      ]
+    },
+    "tjallaren": {
+      "title": "Tjallaren",
+      "giver": "babs",
+      "at": [
+        -900,
+        -300
+      ],
+      "reward": 3000,
+      "intro": [
+        [
+          "Babs",
+          "Någon pratar med kommissarie Falk. Tre personer kände till förra leveransen: Lotta, Nisse och Jocke."
+        ],
+        [
+          "Babs",
+          "Falk visste att bilen var blå. Den lackades om samma kväll."
+        ],
+        [
+          "Kim",
+          "Så tjallaren såg den efter lackeringen."
+        ],
+        [
+          "Babs",
+          "Prata med dem. Kom sedan tillbaka med ett namn."
+        ]
+      ],
+      "mid": {
+        "lotta": [
+          [
+            "Lotta",
+            "Leveransen? Jag lastade på förmiddagen och gick hem. Röd skåpbil, precis som vanligt."
+          ]
+        ],
+        "nisse": [
+          [
+            "Nisse",
+            "Jag? Jag låg hemma med feber hela veckan. Fråga vem som helst. Fast den blå färgen blev ju fin."
+          ]
+        ],
+        "jocke": [
+          [
+            "Jocke",
+            "Jag körde inte. Jag fick bara höra att en bil hade stoppats. Vilken färg hade den?"
+          ]
+        ],
+        "välj": [
+          {
+            "who": "Babs",
+            "text": "Nå? Vem är det?",
+            "val": [
+              [
+                "Lotta",
+                "lotta"
+              ],
+              [
+                "Nisse",
+                "nisse"
+              ],
+              [
+                "Jocke",
+                "jocke"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [
+        [
+          "Babs",
+          "Då vet vi."
+        ]
+      ],
+      "endrätt": [
+        [
+          "Babs",
+          "Febersjuk, men känner till färgen. Bra lyssnat. Nisse får flytta till en annan stad i kväll."
+        ]
+      ],
+      "endfel": [
+        [
+          "Babs",
+          "Konstigt. Falk ringde nyss Nisse medan jag stod bredvid. Du hade fel, men nu vet vi. Halva lönen."
+        ]
+      ],
+      "goals": [
+        "Prata med de tre misstänkta, {n} kvar",
+        "Åk tillbaka till Babs"
+      ]
+    },
+    "hamnen": {
+      "title": "Hamnen",
+      "giver": "viggo",
+      "at": [
+        -120,
+        -170
+      ],
+      "reward": 3500,
+      "intro": [
+        [
+          "Viggo",
+          "Vi har en båt! Alltså, någon annan har en båt. Den lägger till vid Flaten med lådor."
+        ],
+        [
+          "Kim",
+          "Och vi har en skåpbil?"
+        ],
+        [
+          "Viggo",
+          "Den har du snart. Lasta tre lådor vid stranden och kör dem till lagret. Polisen har hört något."
+        ]
+      ],
+      "mid": {
+        "lastad": [
+          [
+            "Viggo",
+            "Allt inne! Kör! Jag tar bussen!"
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Viggo",
+          "Hela lasten! Babs säger att lagret kan bli ditt om du har råd."
+        ],
+        [
+          "Kim",
+          "Vad är det i lådorna?"
+        ],
+        [
+          "Viggo",
+          "Tomatfrön. Jättemånga tomatfrön."
+        ]
+      ],
+      "goals": [
+        "Ta skåpbilen",
+        "Kör till stranden vid Flaten",
+        "Bär lådorna till bilen, {n} kvar",
+        "Kör lasten till lagret",
+        "Skaka av dig polisen",
+        "Bär in lådorna i lagret"
+      ]
+    },
+    "labbet": {
+      "title": "Labbet",
+      "giver": "samira",
+      "at": [
+        128,
+        30
+      ],
+      "reward": 4000,
+      "intro": [
+        [
+          "Samira",
+          "Svartbär. Två av mina gäster hamnade på sjukhus. Det görs i ett labb i industriområdet."
+        ],
+        [
+          "Kim",
+          "Vems labb?"
+        ],
+        [
+          "Samira",
+          "Skuggrådets. Där finns fem vakter. Jag bryr mig inte om hur, bara att det slutar."
+        ]
+      ],
+      "mid": {
+        "inne": [
+          {
+            "who": "Kim",
+            "text": "Vakterna är borta. Utrustningen står kvar.",
+            "val": [
+              [
+                "Bränn alltihop",
+                "bränn"
+              ],
+              [
+                "Behåll labbet, men gör det säkert",
+                "behåll"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [
+        [
+          "Samira",
+          "Det är tyst där nu."
+        ]
+      ],
+      "endbränn": [
+        [
+          "Samira",
+          "Jag såg röken härifrån. Tack, Kim."
+        ]
+      ],
+      "endbehåll": [
+        [
+          "Samira",
+          "Du behöll det. Då är det ditt ansvar vad som lämnar huset. Kom ihåg det."
+        ]
+      ],
+      "goals": [
+        "Åk till labbet i industriområdet",
+        "Slå ut vakterna, {n} kvar",
+        "Kom undan explosionen"
+      ]
+    },
+    "mutan": {
+      "title": "Mutan",
+      "giver": "falk",
+      "at": [
+        -60,
+        60
+      ],
+      "reward": 3000,
+      "intro": [
+        [
+          "Falk",
+          "Kim, eller hur? Jag heter Falk. Jag bestämmer vilka dörrar som sparkas in."
+        ],
+        [
+          "Falk",
+          "Femtusen, så blir din dörr aldrig en av dem. Lämna väskan vid skateparken."
+        ],
+        {
+          "who": "Falk",
+          "text": "Väl?",
+          "val": [
+            [
+              "Du får pengarna.",
+              "betala"
+            ],
+            [
+              "Visst. Säg det en gång till, lite tydligare.",
+              "spela in"
+            ]
+          ]
+        }
+      ],
+      "mid": {
+        "inspelning": [
+          [
+            "Falk",
+            "Femtusen i en väska så skyddar jag dig. Är det tydligt nog?"
+          ],
+          [
+            "Kim",
+            "Kristallklart. Min telefon hörde också."
+          ],
+          [
+            "Falk",
+            "Ta den telefonen från honom!"
+          ]
+        ],
+        "lämna": [
+          [
+            "Falk",
+            "Väskan ligger där den ska. Vi hörs, partner."
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Kim",
+          "Falk är löst, för den här gången."
+        ]
+      ],
+      "endbetala": [
+        [
+          "Falk",
+          "Trevligt att göra affärer. Mina patruller ser åt ett annat håll ett tag."
+        ]
+      ],
+      "endinspelning": [
+        [
+          "Samira",
+          "En inspelning av Falk? Lägg den på ett säkert ställe. Den kan vara värd mer än pengar."
+        ]
+      ],
+      "goals": [
+        "Lämna väskan vid skateparken",
+        "Kom undan Falks män, {n} kvar"
+      ]
+    },
+    "lastrummet": {
+      "title": "Lastrummet",
+      "giver": "samira",
+      "at": [
+        128,
+        30
+      ],
+      "reward": 4500,
+      "intro": [
+        [
+          "Samira",
+          "Mira kände igen en röst på telefon. En flicka från hennes hemort. Hon är inlåst i en lastbil."
+        ],
+        [
+          "Kim",
+          "Skuggrådet?"
+        ],
+        [
+          "Samira",
+          "De fraktar människor, Kim. Bilen rullar genom Skarpnäck nu. Stoppa den. Skjut inte sönder den, de är där inne."
+        ]
+      ],
+      "mid": {
+        "stopp": [
+          [
+            "Föraren",
+            "Du vet inte vems last det här är!"
+          ]
+        ],
+        "öppna": [
+          [
+            "Kvinna",
+            "Är du polis?"
+          ],
+          [
+            "Kim",
+            "Nej. Men dörren är öppen och ingen håller er kvar."
+          ],
+          {
+            "who": "Kvinna",
+            "text": "Vart ska vi ta vägen?",
+            "val": [
+              [
+                "Jag ringer hjälp och väntar här med er.",
+                "hjälp"
+              ],
+              [
+                "Folkhögskolan är nära. Där finns folk ni kan lita på.",
+                "skola"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [
+        [
+          "Samira",
+          "Alla fem är i säkerhet. Mira sitter med dem."
+        ],
+        [
+          "Kim",
+          "Jag vill veta vem som äger bilen."
+        ],
+        [
+          "Samira",
+          "Cornelia Stål. Hon bor i Sköndal och hon vet redan vad du heter."
+        ]
+      ],
+      "goals": [
+        "Stoppa lastbilen utan att spränga den",
+        "Slå ut vakterna, {n} kvar",
+        "Öppna lastrummet"
+      ]
+    },
+    "razzian": {
+      "title": "Razzian",
+      "giver": "samira",
+      "at": [
+        128,
+        30
+      ],
+      "reward": 4000,
+      "intro": [
+        [
+          "Samira",
+          "Polisen är på väg hit nu! Listan över alla som jobbar här ligger på kontoret. De får inte dras in i det här."
+        ],
+        [
+          "Kim",
+          "Jag tar listan. Få ut alla bakvägen."
+        ]
+      ],
+      "mid": {
+        "ute": [
+          [
+            "Samira",
+            "Alla är ute! Spring!"
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Samira",
+          "Listan är bränd. Ingen här får sitt namn i en polisrapport."
+        ],
+        [
+          "Samira",
+          "Det var inte otur, Kim. Någon beställde den här razzian."
+        ]
+      ],
+      "goals": [
+        "Hämta listan på klubben",
+        "Skaka av dig polisen",
+        "Lämna listan till Samira"
+      ]
+    },
+    "banken": {
+      "title": "Banken",
+      "giver": "babs",
+      "at": [
+        -900,
+        -300
+      ],
+      "reward": 12000,
+      "intro": [
+        [
+          "Babs",
+          "Cornelias pengar ligger på banken vid allén. I dag. I morgon är de utomlands."
+        ],
+        [
+          "Kim",
+          "Vi rånar en bank."
+        ],
+        [
+          "Babs",
+          "Vi rånar en rånare. Gå in, håll folk lugna i fyrtio sekunder medan valvet öppnas. Viggo sitter i telefonen."
+        ]
+      ],
+      "mid": {
+        "start": [
+          [
+            "Viggo",
+            "Klockan går! Håll dem borta! Var har jag lagt borren?"
+          ]
+        ],
+        "klar": [
+          [
+            "Viggo",
+            "Valvet är öppet! Oj! Oj, oj, oj! Kör!"
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Babs",
+          "Där är de. Vackra som mina tomater."
+        ],
+        {
+          "who": "Babs",
+          "text": "Hur delar vi?",
+          "val": [
+            [
+              "Lika för alla tre",
+              "lika"
+            ],
+            [
+              "Jag tog risken. Jag vill ha hälften.",
+              "hälften"
+            ]
+          ]
+        }
+      ],
+      "goals": [
+        "Gå in på banken vid allén",
+        "Håll banken: {n} s",
+        "Skaka av dig polisen",
+        "Kör pengarna till Babs",
+        "Töm valvet"
+      ]
+    },
+    "kungen": {
+      "title": "Kungen av stan",
+      "giver": "babs",
+      "at": [
+        -900,
+        -300
+      ],
+      "reward": 25000,
+      "intro": [
+        [
+          "Babs",
+          "Cornelia Stål vill träffas. Det betyder att hon är rädd."
+        ],
+        [
+          "Samira",
+          "Hon har tio man runt villan i Sköndal."
+        ],
+        [
+          "Viggo",
+          "Och vi är fyra! Tre. Jag har ont i foten."
+        ],
+        [
+          "Kim",
+          "Jag går in. Det här slutar i kväll."
+        ]
+      ],
+      "mid": {
+        "villa": [
+          [
+            "Cornelia",
+            "Kim från Pilotgatan. Du kunde ha fått en lön i stället för en grav."
+          ]
+        ],
+        "hon": [
+          [
+            "Cornelia",
+            "Stopp! Vi är vuxna människor. Allt det här kan bli ditt."
+          ],
+          {
+            "who": "Cornelia",
+            "text": "Vad vill du ha?",
+            "val": [
+              [
+                "Makten. Skarpnäck är mitt nu.",
+                "makt"
+              ],
+              [
+                "Ett slut. Jag tar pengarna och lämnar stan.",
+                "flykt"
+              ],
+              [
+                "Hela Skuggrådet bakom galler. Och resten också.",
+                "svek"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [],
+      "endmakt": [
+        [
+          "Kim",
+          "Hörnen, klubben, vägarna. Allt är mitt."
+        ],
+        [
+          "Babs",
+          "Då är det dags att du lär dig odla tomater."
+        ],
+        [
+          "Samira",
+          "Kom ihåg vad du lovade personalen, kungen."
+        ]
+      ],
+      "endflykt": [
+        [
+          "Viggo",
+          "Så du drar? På riktigt?"
+        ],
+        [
+          "Kim",
+          "Bussen går åt båda hållen, Viggo."
+        ],
+        [
+          "Viggo",
+          "Jag tar hand om ettan på Pilotgatan. Kom tillbaka när du saknar mig."
+        ]
+      ],
+      "endsvek": [
+        [
+          "Polisradion",
+          "Vi har inspelningar, listor och namn. Skuggrådet är gripet. Babs också."
+        ],
+        [
+          "Babs",
+          "Du har din mammas ögon, Kim. Hon hade gjort samma sak."
+        ],
+        [
+          "Kim",
+          "Jag vet."
+        ]
+      ],
+      "goals": [
+        "Åk till villan i Sköndal",
+        "Slå ut Skuggrådets vakter, {n} kvar",
+        "Konfrontera Cornelia"
+      ]
+    }
+  },
+  "order": [
+    "forsta",
+    "skulden",
+    "provleveransen",
+    "gathorn",
+    "nattklubben",
+    "kunden",
+    "tjallaren",
+    "hamnen",
+    "labbet",
+    "mutan",
+    "lastrummet",
+    "razzian",
+    "banken",
+    "kungen"
+  ],
+  "nyheter": [
+    "Polisen säger sig ha koll på läget i Skarpnäck. Ingen annan säger det.",
+    "Tunnelbanan mot Skarpnäck går som den ska. Det är nyheten.",
+    "Vädret: växlande, med chans till allt.",
+    "Gymmet Järnverket har förlängt öppettiderna.",
+    "Grannar klagar på mopeder som kör om natten.",
+    "Ett nytt kafébord har ställts ut på allén. Fler väntas."
+  ],
+  "småprat": [
+    "Hej hej!",
+    "Fint väder, va?",
+    "Bussen är sen igen.",
+    "Har du sett min nyckelknippa?",
+    "Jag ska bara till affären.",
+    "Sjuan i kväll, missa inte det.",
+    "Det blir regn sen, sägs det.",
+    "Skarpnäck är bäst, fråga vem som helst.",
+    "Tvättstugan var upptagen. Igen.",
+    "Jag har bråttom, förlåt.",
+    "Vet du när biblioteket stänger?",
+    "Hunden vill alltid gå en sväng till.",
+    "Någon har ställt en soffa i porten.",
+    "Vi ses på torget."
+  ],
+  "grannar": [
+    {
+      "namn": "Birgitta",
+      "plats": "ICA Nära Skarpnäck",
+      "rader": [
+        "Jag flyttade hit 1987. Då luktade det fortfarande nytt tegel.",
+        "Grannen påstår att katten kan öppna kylen. Jag tror honom.",
+        "Gå till biblioteket nån gång. Det är gratis, till skillnad från allt annat."
+      ]
+    },
+    {
+      "namn": "Jussi",
+      "plats": "Pizzeria Skarpnäck",
+      "rader": [
+        "En kebabpizza om dagen håller doktorn förvirrad.",
+        "Jag väntar på en kompis. Har gjort det sen i tisdags.",
+        "Ser du blåljus ute vid Flaten så vänd om."
+      ]
+    },
+    {
+      "namn": "Leyla",
+      "plats": "Skarpnäcks bibliotek",
+      "rader": [
+        "Jag pluggar till körkortet. Du verkar kunna behöva det också.",
+        "Lugnaste platsen i stan. Stör den inte.",
+        "Förr var det här ett flygfält. Tänk dig propellrar över tegeltaken."
+      ]
+    },
+    {
+      "namn": "Sune",
+      "plats": "Direkten Skarpnäck",
+      "rader": [
+        "Triss, kaffe och kvällstidning. Mer behövs inte.",
+        "Jag har sett allt från det här hörnet. Nästan allt.",
+        "Nån har målat på väggen igen. Ganska snyggt, faktiskt."
+      ]
+    },
+    {
+      "namn": "Ayla",
+      "plats": "Natalies Krog & Pizzeria",
+      "rader": [
+        "Fredagsquiz här. Vi behöver någon som kan geografi.",
+        "Du ser ut som att du inte sovit. Ät något.",
+        "Musiken är för hög och det är precis lagom."
+      ]
+    },
+    {
+      "namn": "Krister",
+      "plats": "Coop Skarpnäck",
+      "rader": [
+        "Pantmaskinen och jag har en pågående konflikt.",
+        "Trettio kronor för en gurka. Var ska det sluta?",
+        "Jag cyklar numera. Billigare än böter."
+      ]
+    }
+  ],
+  "kund": {
+    "nöjd": [
+      "Tack, du räddade min kväll.",
+      "Precis i tid.",
+      "Samma tid nästa vecka?",
+      "Du är pålitlig, det gillar jag."
+    ],
+    "extra": [
+      "Åh, du blandade den som jag gillar den!",
+      "Det här var lyx. Behåll växeln."
+    ],
+    "sur": [
+      "Jag väntade förgäves. Skärp dig.",
+      "Glöm det, jag går hem.",
+      "Du är inte att lita på."
+    ]
+  },
+  "side": {
+    "bokskulden": {
+      "title": "Lappen i boken",
+      "giver": "Agneta",
+      "room": "bibliotek",
+      "after": "forsta",
+      "reward": 900,
+      "intro": [
+        [
+          "Agneta",
+          "Någon lämnade tillbaka en bok och ringde sedan i panik. Det låg visst något viktigt i den."
+        ],
+        [
+          "Kim",
+          "Vilken bok?"
+        ],
+        [
+          "Agneta",
+          "Det sa hen inte. Och jag har tre hyllor deckare. Hjälp mig leta."
+        ]
+      ],
+      "mid": {
+        "tomt": [
+          "Bara ett gammalt lånekort.",
+          "Ett torkat löv. Inget mer."
+        ],
+        "fynd": [
+          [
+            "Kim",
+            "Ett kuvert. Tjocka sedlar."
+          ],
+          {
+            "who": "Agneta",
+            "text": "Det är hennes hyra. Vad säger du?",
+            "val": [
+              [
+                "Lämna tillbaka allt.",
+                "lämna"
+              ],
+              [
+                "Hittelön går före. Jag tar det.",
+                "behåll"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [],
+      "endlämna": [
+        [
+          "Agneta",
+          "Hon grät av lättnad. Här, från oss båda."
+        ]
+      ],
+      "endbehåll": [
+        [
+          "Agneta",
+          "Det där var inte snällt, Kim."
+        ]
+      ],
+      "goals": [
+        "Leta i hyllorna, {n} kvar"
+      ]
+    },
+    "ringen": {
+      "title": "Ringen",
+      "giver": "Bertil",
+      "room": "pantbank",
+      "after": "skulden",
+      "reward": 1400,
+      "intro": [
+        [
+          "Bertil",
+          "En man snodde en ring ur min disk. Den är pantsatt, inte såld. Ägaren kommer i morgon."
+        ],
+        [
+          "Kim",
+          "Har du sett honom förr?"
+        ],
+        [
+          "Bertil",
+          "Nyklippt. Fråga på Salong Saxen."
+        ]
+      ],
+      "mid": {
+        "frisör": [
+          [
+            "Frisören",
+            "Kort i nacken, grå jacka? Han gick härifrån nyss. Titta utanför."
+          ]
+        ],
+        "fast": [
+          [
+            "Mannen",
+            "Det var min mormors ring! Jag hade inte råd att lösa ut den."
+          ],
+          {
+            "who": "Kim",
+            "text": "Vad gör vi?",
+            "val": [
+              [
+                "Ge hit ringen. Prata med Bertil som folk.",
+                "prata"
+              ],
+              [
+                "Ge hit ringen och stick.",
+                "stick"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [],
+      "endprata": [
+        [
+          "Bertil",
+          "Han var här och bad om ursäkt. Han får en månad till."
+        ]
+      ],
+      "endstick": [
+        [
+          "Bertil",
+          "Bra. Ringen är hemma."
+        ]
+      ],
+      "goals": [
+        "Fråga på Salong Saxen",
+        "Hitta mannen utanför",
+        "Lämna ringen på pantbanken"
+      ]
+    },
+    "nattskiftet": {
+      "title": "Nattskiftet",
+      "giver": "Ellen",
+      "room": "vard",
+      "after": "provleveransen",
+      "reward": 1600,
+      "intro": [
+        [
+          "Ellen",
+          "Väskan med kylmedicin försvann ur receptionen. Folk behöver den i kväll."
+        ],
+        [
+          "Kim",
+          "Polisen då?"
+        ],
+        [
+          "Ellen",
+          "De kommer på måndag. En kille med pizzakartong satt här just innan."
+        ]
+      ],
+      "mid": {
+        "pizza": [
+          [
+            "Bagaren",
+            "Han med två capricciosa? Han pratade om att träna sen. Kolla gymmet."
+          ]
+        ],
+        "väska": [
+          [
+            "Kim",
+            "Kylväskan. Fortfarande kall. Tillbaka, fort."
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Ellen",
+          "Allt finns kvar. Du räddade några människors kväll."
+        ]
+      ],
+      "goals": [
+        "Fråga på Pizzeria Piloten",
+        "Sök igenom gymmet",
+        "Lämna väskan på vårdcentralen"
+      ]
+    },
+    "beskyddet": {
+      "title": "Beskyddet",
+      "giver": "Yusuf",
+      "room": "mat:pizza1",
+      "after": "gathorn",
+      "reward": 2000,
+      "intro": [
+        [
+          "Yusuf",
+          "Två herrar vill sälja mig försäkring. Mot dem själva."
+        ],
+        [
+          "Kim",
+          "När kommer de?"
+        ],
+        [
+          "Yusuf",
+          "Nu. Ta en stol, men slå inte sönder den."
+        ]
+      ],
+      "mid": {
+        "in": [
+          [
+            "Indrivaren",
+            "Fredag, Yusuf. Fem tusen."
+          ],
+          [
+            "Kim",
+            "Han har redan en försäkring."
+          ],
+          [
+            "Indrivaren",
+            "Vem? Du?"
+          ]
+        ],
+        "ute": [
+          [
+            "Indrivaren",
+            "Okej! Okej! Vi byter pizzeria!"
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Yusuf",
+          "Du äter gratis i en vecka. Nästan gratis."
+        ]
+      ],
+      "goals": [
+        "Vänta i pizzerian",
+        "Kasta ut indrivarna"
+      ]
+    },
+    "kortspelet": {
+      "title": "Märkta kort",
+      "giver": "Kalle",
+      "room": "kallare",
+      "after": "nattklubben",
+      "reward": 2600,
+      "intro": [
+        [
+          "Kalle",
+          "Någon vinner för mycket här nere. Huset är jag, så jag tar det personligt."
+        ],
+        [
+          "Kim",
+          "Du vill att jag tittar?"
+        ],
+        [
+          "Kalle",
+          "Titta på båda borden. Diskret."
+        ]
+      ],
+      "mid": {
+        "kort": [
+          [
+            "Kim",
+            "Ett litet hack i hörnet på varje ess."
+          ]
+        ],
+        "tärning": [
+          [
+            "Kim",
+            "Tärningarna verkar ärliga. Det är nästan ovanligt."
+          ]
+        ],
+        "fusk": [
+          [
+            "Kim",
+            "Fina ess. Har du gjort dem själv?"
+          ],
+          [
+            "Spelaren",
+            "Jag skulle precis gå!"
+          ]
+        ],
+        "fast": [
+          [
+            "Spelaren",
+            "Halva vinsten är din om du säger att jag hann undan."
+          ],
+          {
+            "who": "Kim",
+            "text": "Tja.",
+            "val": [
+              [
+                "Pengarna går tillbaka till Kalle.",
+                "kalle"
+              ],
+              [
+                "Vi delar, och du kommer aldrig tillbaka.",
+                "dela"
+              ]
+            ]
+          }
+        ]
+      },
+      "end": [],
+      "endkalle": [
+        [
+          "Kalle",
+          "Ärligt folk. I min källare. Vem kunde ana."
+        ]
+      ],
+      "enddela": [
+        [
+          "Kalle",
+          "Hann undan, säger du. Jaha."
+        ]
+      ],
+      "goals": [
+        "Kolla borden, {n} kvar",
+        "Konfrontera fuskaren",
+        "Fånga fuskaren utanför",
+        "Gå ner till Kalle"
+      ]
+    },
+    "mappen": {
+      "title": "Mappen",
+      "giver": "Jansson",
+      "room": "polis",
+      "after": "mutan",
+      "reward": 3000,
+      "intro": [
+        [
+          "Jansson",
+          "Någon här inne tänker köra mappen om Falk genom strimlaren i kväll. Jag får inte röra den."
+        ],
+        [
+          "Kim",
+          "Men jag får?"
+        ],
+        [
+          "Jansson",
+          "Du får bjuda min kollega på fika. Resten har jag inte sett."
+        ]
+      ],
+      "mid": {
+        "fika": [
+          [
+            "Kollegan",
+            "Kaffe OCH bulle? Sätt dig inte, jag äter i pentryt."
+          ]
+        ],
+        "arkiv": [
+          [
+            "Agneta",
+            "En mapp bland årsredovisningarna. Där letar ingen."
+          ]
+        ]
+      },
+      "end": [
+        [
+          "Jansson",
+          "Nu kan den inte försvinna. Det var rätt gjort, även om det gick fel väg."
+        ]
+      ],
+      "goals": [
+        "Köp fika på Skarpnäcks Livs",
+        "Bjud kollegan på stationen",
+        "Ta mappen innan fikan tar slut",
+        "Göm mappen på biblioteket"
+      ]
+    }
+  },
+  "reaktioner": {
+    "brand": [
+      "Det brinner!",
+      "Ring brandkåren!",
+      "Akta, det sprider sig!",
+      "Vilken rök…",
+      "Har någon ringt 112?"
+    ],
+    "explosion": [
+      "Vad i helvete var det?",
+      "Det small!",
+      "Är alla oskadda?",
+      "Jag hör inget på ena örat.",
+      "Det där var ingen smällare."
+    ],
+    "ras": [
+      "Hela huset rasade!",
+      "Bor det någon där?",
+      "Jag har aldrig sett något liknande.",
+      "Kommunen lär få mycket att göra.",
+      "Stå inte så nära!"
+    ],
+    "krock": [
+      "Såg du smällen?",
+      "Körkortet i ett flingpaket, va?",
+      "Gick det bra?",
+      "Det där blir dyrt.",
+      "Jag såg alltihop."
+    ],
+    "skadad": [
+      "Ring en ambulans!",
+      "Ligg still, hjälp kommer.",
+      "Andas personen?",
+      "Gör plats!",
+      "Vem gjorde det här?"
+    ],
+    "lagning": [
+      "Snabba gubbar, det där.",
+      "Skönt att de lagar direkt.",
+      "Där går skattepengarna."
+    ],
+    "filmar": [
+      "Det här lägger jag ut.",
+      "Vänta, jag filmar.",
+      "Ingen kommer tro mig annars."
+    ],
+    "knuff": [
+      "Ursäkta!",
+      "Se dig för.",
+      "Lugn i stormen.",
+      "Hallå där."
+    ],
+    "knuffad": [
+      "Vad gör du?!",
+      "Är du inte klok?",
+      "Spring inte ner folk!"
+    ],
+    "bil": [
+      "Kör försiktigt!",
+      "Det här är ingen motorväg!",
+      "Idiot!",
+      "Sakta ner!"
+    ],
+    "skott": [
+      "Den där skjuter!",
+      "Ner! Ner!",
+      "Gå härifrån!"
+    ]
+  }
+}

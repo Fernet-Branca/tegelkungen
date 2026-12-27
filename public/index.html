@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tegelkungen</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+<canvas id="view"></canvas>
+<div id="hud" hidden>
+  <div id="street"></div>
+  <div id="near"></div>
+  <canvas id="mini" width="400" height="400"></canvas>
+  <div id="count"></div>
+  <div id="toast" role="status"></div>
+<div id="keys">E använd · M karta · I fickor · J uppdrag · Esc paus</div>
+</div>
+<pre id="perf" hidden></pre>
+<div id="bigmap" hidden>
+  <canvas id="mapc"></canvas>
+  <p>Klicka för att visa vägen. Shift + klick flyttar dig dit. M stänger.</p>
+</div>
+<div id="start">
+  <div>
+    <h1>Tegelkungen</h1>
+    <div id="load"><div id="bar" role="progressbar" aria-label="Laddar" aria-valuemin="0" aria-valuemax="100"><i></i></div><span id="step">Hämtar kartan</span></div>
+    <div class="row"><button id="go" disabled hidden>Börja spela</button><button id="new" class="second" hidden>Nytt spel</button></div>
+    <div class="cols">
+    <dl>
+      <dt>W A S D</dt><dd>gå och köra</dd><dt>Shift</dt><dd>spring</dd><dt>Mellanslag</dt><dd>hoppa, handbroms</dd><dt>E</dt><dd>prata, köp, kliv i och ur</dd>
+      <dt>Vänster musknapp</dt><dd>slå, skjut</dd><dt>Höger musknapp</dt><dd>sikta</dd><dt>1–8, hjul</dt><dd>byt vapen</dd><dt>R</dt><dd>ladda om</dd><dt>X</dt><dd>kasta sprängladdning</dd>
+    </dl>
+    <dl>
+      <dt>M</dt><dd>karta: klick visar vägen, Shift + klick flyttar dig</dd><dt>I</dt><dd>fickor, taxi</dd><dt>J</dt><dd>väg till nästa uppdrag</dd><dt>V</dt><dd>byt kamera</dd><dt>H</dt><dd>tuta</dd>
+      <dt>T, F</dt><dd>tid på dygnet, flyg</dd><dt>G, P</dt><dd>grafik, prestanda</dd><dt>F11</dt><dd>helskärm</dd>
+    </dl>
+    </div>
+    <div class="vol"><label>Effekter <input id="v_fx" type="range" min="0" max="1" step=".05"></label><label>Omgivning <input id="v_env" type="range" min="0" max="1" step=".05"></label><label>Röster <input id="v_voice" type="range" min="0" max="1" step=".05"></label></div>
+    <p id="sources">Kartdata © OpenStreetMaps bidragsgivare (ODbL), Overture Maps Foundation. Höjddata: Terrain Tiles, bl.a. EU-DEM (Copernicus). Trädhöjder: Meta/WRI (CC BY 4.0). Innehåller modifierade Copernicus Sentinel-data 2026. Material och himlar: Poly Haven (CC0). Figurer: MakeHuman (CC0). Personer, gäng och händelser är påhittade.</p>
+  </div>
+</div>
+<div id="credit">© OpenStreetMaps bidragsgivare m.fl.</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+ "rykte": [[80, "Älskad i stan", ["Schysst att ha dig i området.", "Säg till om du behöver något."]], [60, "Respekterad", ["Tja. Allt lugnt?", "Kul att se dig."]], [40, "Okänd", []], [20, "Illa omtyckt", ["Jaha. Du.", "Jag har inget att säga dig."]], [0, "Avskydd", ["Gå härifrån.", "Alla vet vad du har gjort."]]],
+ "vill_inte": "Ingen vill jobba för dig just nu. Gör något åt ditt rykte först.",
+ "bråk": { "ring": "Det står en galning vid mitt hörn och vill ha grejerna gratis. Kom hit!", "mål": "Hjälp {namn}", "tack": "Tack. Jag trodde han skulle slå ner mig.", "sent": "Du kom inte. Han tog allt jag hade på mig." },
+ "polis": { "ring": "Polisen snokar här. Hämta kassan innan de slår till!", "mål": "Hämta kassan hos {namn}", "tack": "Bra. Nu har jag inget på mig om de visiterar.", "sent": "De tog mig. Tack för hjälpen.", "val": "Hämta kassan" },
+ "förskott": { "ring": "Du, kan vi snacka? Det är om pengar. Kom förbi.", "mål": "Prata med {namn}", "fråga": "Hyran är sen. Kan du lägga ut {kr}?", "ja": "Ge förskottet", "nej": "Inte mitt problem", "tack": "Det glömmer jag inte.", "surt": "Jaha. Då vet jag var jag står.", "sent": "Glöm det. Jag löste det själv." },
+ "varning": ["Jag såg två målade bussar samla ihop sig. Jag tror de är på väg till {plats}.", "Det snackas i tvättstugan om polisen och {plats}. Skynda dig."],
+ "gängvarning": ["Ett gäng står och laddar upp nära {plats}. Var försiktig.", "De är på väg mot {plats}. Jag hörde dem."],
+ "tips_polis": "{namn} har pratat med polisen om dig.",
+ "förhandla": { "mål": "Förhandla med {gäng}", "fråga": "Du kan slåss, eller så betalar du. Då rör vi inte {plats} på ett dygn.", "ja": "Betala för lugn", "nej": "Aldrig i livet", "avtal": "Klokt. Vi ses i morgon.", "bråk": "Ditt val." }
+}

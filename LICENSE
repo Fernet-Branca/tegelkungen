@@ -1,0 +1,37 @@
+TEGELKUNGEN - LICENS
+
+Upphovsrätt (c) 2026. Ägaren av detta repository ("upphovspersonen").
+Alla rättigheter förbehållna.
+
+Spelet Tegelkungen, med dess källkod, berättelse, dialog, figurer, namn och övrigt eget innehåll, ägs av
+upphovspersonen.
+
+DU FÅR
+  - ladda ner och spela spelet för eget, privat bruk.
+
+DU FÅR INTE, utan skriftligt tillstånd från upphovspersonen
+  - sälja, hyra ut eller på annat sätt tjäna pengar på spelet eller delar av det,
+  - ändra, bearbeta, översätta eller bygga vidare på spelet eller delar av det,
+  - sprida, publicera eller lägga upp kopior av spelet, ändrade eller oändrade,
+  - använda kod eller eget innehåll i andra verk.
+
+Detta inskränker inte de rätter att visa och förgrena (fork) ett publikt repository inom GitHub som följer av
+GitHubs användarvillkor.
+
+TREDJEPARTSMATERIAL
+Följande ägs av andra och omfattas av sina egna licenser, inte av villkoren ovan:
+  - Three.js (public/vendor): MIT-licensen, se public/vendor/three-LICENSE.
+  - Kartdata (public/data): (c) OpenStreetMaps bidragsgivare, via Overture Maps Foundation. Open Database License
+    (ODbL) 1.0. Den får användas, ändras och spridas enligt den licensen.
+  - Höjddata: Terrain Tiles, bland annat EU-DEM (Copernicus).
+  - Trädhöjder: Meta och World Resources Institute, CC BY 4.0.
+  - Satellitbild: innehåller modifierade Copernicus Sentinel-data 2026.
+  - Material, löv och himlar: Poly Haven, CC0.
+  - Figurernas grundkropp: MakeHuman, CC0.
+
+SPELET LEVERERAS I BEFINTLIGT SKICK, utan garantier av något slag. Upphovspersonen ansvarar inte för skada som
+uppstår genom användningen.
+
+--------------------------------------------------------------------------------
+In English: All rights reserved. You may download and play the game for private use. You may not sell, modify or
+redistribute it without written permission. Third-party material listed above keeps its own licences.

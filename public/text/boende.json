@@ -1,0 +1,8 @@
+{
+ "ringer": ["Vem är det?", "Jag köper inget!", "Jaha? Kom in då, men ta av skorna.", "Är det om tvättiden igen?"],
+ "vänlig": ["Sätt dig, det finns kaffe på spisen.", "Trevligt med besök. Det är inte ofta.", "Har du hört vad som hänt nere vid torget?", "Ta en kaka. Ta två, du ser hungrig ut."],
+ "sur": ["Ut härifrån innan jag ringer polisen!", "Vem har släppt in dig?", "Jag jobbade natt. Försvinn."],
+ "rädd": ["Jag har inga pengar! Ta teven, men gå!", "Snälla, jag har inte sett något.", "Gå! Jag öppnar aldrig mer."],
+ "hål": ["Vad i helvete! Min vägg!", "Det drar! Det drar något fruktansvärt!", "Jag bor här! Ser du inte det?", "Ring någon! Ring hantverkarna!", "Där satt ju tavlan.", "Försäkringen kommer aldrig att tro mig.", "Jaha. Öppen planlösning, då."],
+ "tomt": ["Ingen svarar. Det är släckt där inne.", "Du hör en teve, men ingen öppnar."]
+}

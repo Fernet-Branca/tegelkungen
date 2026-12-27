@@ -1,0 +1,38 @@
+{
+ "allians": "Gängen har börjat prata med varandra. Någon betalar dem. Räkna med hårdare anfall.",
+ "redo": "Alla fem är dina. Nu vill mannen bakom alliansen prata. Gå till torget, eller öppna Nätverket.",
+ "krav": "Du behöver alla fem stadsdelarna och minst tre anställda som inte sitter häktade.",
+ "intro": [
+  ["Direktören", "Grattis. Fem hörn. Jag har sett folk klara tre."],
+  ["Kim", "Vem fan är du?"],
+  ["Direktören", "Den som lånade ut pengarna till dem du slog ut. Nu är det dina hörn som ska betala."],
+  ["Kim", "Kom och hämta dem då."],
+  ["Direktören", "Det gör jag. Tre ställen. I kväll."]
+ ],
+ "bokslut": [
+  ["Kim", "Det var alla tre. Vad har han mer?"],
+  ["Telefonen", "Pärmen. Allt han lånat ut och till vem. Utan den är han bara en gubbe i kostym. Den finns på hans kontor."]
+ ],
+ "möte": [
+  ["Kim", "Jag har din pärm."],
+  ["Direktören", "Då kommer du till torget och lämnar tillbaka den."]
+ ],
+ "fast": [
+  ["Direktören", "Sluta. Sluta! Vi kan göra upp."],
+  { "who": "Kim", "text": "Vad vill du ha, Direktören?", "val": [["Lämna Skarpnäck och kom aldrig tillbaka.", "bort"], ["Alla pengar du har. Sen får du gå.", "pengar"]] }
+ ],
+ "slut": {
+  "bort": ["Direktören tar sista tunnelbanan mot stan. Ingen vinkar.", 15, 0],
+  "pengar": ["Han tömmer kassaskåpet och går. Folk säger att du är värre än han var.", -10, 150000],
+  "död": ["Direktören ligger på torget. Det blir tyst i Skarpnäck, men inte den bra sortens tystnad.", -15, 100000]
+ },
+ "misslyckat": "Alliansen höll stånd. Samla dig och försök igen från torget.",
+ "mål": {
+  "hörn": "Försvara {plats} ({n} av 3)",
+  "kontor": "Ta dig till Direktörens kontor",
+  "pärm": "Ta pärmen",
+  "boss": "Slå ut Direktörens livvakter och få honom att ge sig",
+  "start": "Slutstriden"
+ },
+ "kung": ["Kungen själv.", "Allt lugnt sedan du tog över.", "Säg till om någon bråkar."]
+}
